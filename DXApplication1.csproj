@@ -1,0 +1,784 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="12.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{DC705F4D-2318-4C60-8DF3-B79897282B51}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>DXApplication1</RootNamespace>
+    <AssemblyName>MedicaSoftx</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>2.0</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <TargetFrameworkProfile />
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\Users\Grigorius\Desktop\MedicaSoftx\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Unc</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <InstallUrl>\\Users\Grigorius\Desktop\MedicaSoftx\</InstallUrl>
+    <UpdateUrl>\\Users\Grigorius\Desktop\MedicaSoftx\</UpdateUrl>
+    <ApplicationRevision>9</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>CD84DBC80DBA3E6B0890E8E54AC1BF7F92362D9C</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>DXApplication1_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>MedicalSoft.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="DevExpress.BonusSkins.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Charts.v19.2.Core, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.CodeParser.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Data.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.DataAccess.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Office.v19.2.Core, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v19.2.Core, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v19.2.Core, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v19.2.Core, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.RichEdit.v19.2.Core, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v19.2.Export, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Sparkline.v19.2.Core, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v19.2.UI, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Xpo.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraGauges.v19.2.Core, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraNavBar.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v19.2.Extensions, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraScheduler.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraScheduler.v19.2.Core, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraScheduler.v19.2.Extensions, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraTreeList.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraWizard.v19.2, Version=19.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutBox1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AboutBox1.Designer.cs">
+      <DependentUpon>AboutBox1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChangePasswordForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ChangePasswordForm.Designer.cs">
+      <DependentUpon>ChangePasswordForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ConnectionString.cs" />
+    <Compile Include="ContextMenuClass.cs" />
+    <Compile Include="CryptClass.cs" />
+    <Compile Include="dpIzlezniFakturi.cs" />
+    <Compile Include="dpVlezniFakturi.cs" />
+    <Compile Include="dpKomitenti.cs" />
+    <Compile Include="FinansiskiPregled.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="FinansiskiPregled.Designer.cs">
+      <DependentUpon>FinansiskiPregled.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MescenIzvestajPoNacinPlakanje.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MescenIzvestajPoNacinPlakanje.Designer.cs">
+      <DependentUpon>MescenIzvestajPoNacinPlakanje.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MesecenIzvestajPoUslugi.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MesecenIzvestajPoUslugi.Designer.cs">
+      <DependentUpon>MesecenIzvestajPoUslugi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MesecenIzvestaj_Employee.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MesecenIzvestaj_Employee.Designer.cs">
+      <DependentUpon>MesecenIzvestaj_Employee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyCustomMsgBox4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyCustomMsgBox4.designer.cs">
+      <DependentUpon>MyCustomMsgBox4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DnevenPrometPacienti_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DnevenPrometPacienti_UserControl.Designer.cs">
+      <DependentUpon>DnevenPrometPacienti_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PasswordValidator.cs" />
+    <Compile Include="PregledMesecenIzvestajPoUslugi_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PregledMesecenIzvestajPoUslugi_UserControl.Designer.cs">
+      <DependentUpon>PregledMesecenIzvestajPoUslugi_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PregledMesecenIzvestajPoNacinPlakanje_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PregledMesecenIzvestajPoNacinPlakanje_UserControl.Designer.cs">
+      <DependentUpon>PregledMesecenIzvestajPoNacinPlakanje_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PregledMesecenIzvestajZaBonusi_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PregledMesecenIzvestajZaBonusi_UserControl.Designer.cs">
+      <DependentUpon>PregledMesecenIzvestajZaBonusi_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PregledMesecenIzvestajPoVraboten_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PregledMesecenIzvestajPoVraboten_UserControl.Designer.cs">
+      <DependentUpon>PregledMesecenIzvestajPoVraboten_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PregledFinansiskiPregled_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PregledFinansiskiPregled_UserControl.Designer.cs">
+      <DependentUpon>PregledFinansiskiPregled_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VlezniFakturi_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="VlezniFakturi_UserControl.Designer.cs">
+      <DependentUpon>VlezniFakturi_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IzlezniFakturi_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="IzlezniFakturi_UserControl.Designer.cs">
+      <DependentUpon>IzlezniFakturi_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Komitenti_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Komitenti_UserControl.Designer.cs">
+      <DependentUpon>Komitenti_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Trosoci_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Trosoci_UserControl.Designer.cs">
+      <DependentUpon>Trosoci_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Diagnozi_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Diagnozi_UserControl.Designer.cs">
+      <DependentUpon>Diagnozi_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dpTrosoci.cs" />
+    <Compile Include="dpUslugi.cs" />
+    <Compile Include="RodendeniIzvestaj.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="RodendeniIzvestaj.Designer.cs">
+      <DependentUpon>RodendeniIzvestaj.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MesecenIzvestajDetalno.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MesecenIzvestajDetalno.Designer.cs">
+      <DependentUpon>MesecenIzvestajDetalno.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyCustomMsgBox3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyCustomMsgBox3.designer.cs">
+      <DependentUpon>MyCustomMsgBox3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PregledTerminiVraboteni.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PregledTerminiVraboteni.Designer.cs">
+      <DependentUpon>PregledTerminiVraboteni.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PregledMesecenDetalno_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PregledMesecenDetalno_UserControl.Designer.cs">
+      <DependentUpon>PregledMesecenDetalno_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PregledTerminiVraboteni_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PregledTerminiVraboteni_UserControl.Designer.cs">
+      <DependentUpon>PregledTerminiVraboteni_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PregledTermini_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PregledTermini_UserControl.Designer.cs">
+      <DependentUpon>PregledTermini_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PregledTermini.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PregledTermini.Designer.cs">
+      <DependentUpon>PregledTermini.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DnevenIzvestaj.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="DnevenIzvestaj.Designer.cs">
+      <DependentUpon>DnevenIzvestaj.cs</DependentUpon>
+    </Compile>
+    <Compile Include="dpDijagnozi.cs" />
+    <Compile Include="dpDnevenPromet.cs" />
+    <Compile Include="dpKonfig.cs" />
+    <Compile Include="dpKorisnici.cs" />
+    <Compile Include="dpPacienti.cs" />
+    <Compile Include="GodisenIzvestaj.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="GodisenIzvestaj.Designer.cs">
+      <DependentUpon>GodisenIzvestaj.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IzjavaSoglasnost.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="IzjavaSoglasnost.Designer.cs">
+      <DependentUpon>IzjavaSoglasnost.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Izvestaj.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Izvestaj.Designer.cs">
+      <DependentUpon>Izvestaj.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Korisnici_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Korisnici_UserControl.Designer.cs">
+      <DependentUpon>Korisnici_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LogInForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LogInForm.Designer.cs">
+      <DependentUpon>LogInForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MedicinskaIstorija.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MedicinskaIstorija.Designer.cs">
+      <DependentUpon>MedicinskaIstorija.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MedicinskaIstorija_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MedicinskaIstorija_UserControl.Designer.cs">
+      <DependentUpon>MedicinskaIstorija_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MesecenIzvestaj.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MesecenIzvestaj.Designer.cs">
+      <DependentUpon>MesecenIzvestaj.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyCustomMsgBox.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyCustomMsgBox.designer.cs">
+      <DependentUpon>MyCustomMsgBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyCustomMsgBox1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyCustomMsgBox1.designer.cs">
+      <DependentUpon>MyCustomMsgBox1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyCustomMsgBox2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyCustomMsgBox2.designer.cs">
+      <DependentUpon>MyCustomMsgBox2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyCustomMsgBoxError.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MyCustomMsgBoxError.designer.cs">
+      <DependentUpon>MyCustomMsgBoxError.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OutlookAppointmentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="OutlookAppointmentForm.Designer.cs">
+      <DependentUpon>OutlookAppointmentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pacienti_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Pacienti_UserControl.Designer.cs">
+      <DependentUpon>Pacienti_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Podesuvanje_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Podesuvanje_UserControl.Designer.cs">
+      <DependentUpon>Podesuvanje_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PosleTerapija.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="PosleTerapija.Designer.cs">
+      <DependentUpon>PosleTerapija.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Potvrda.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Potvrda.Designer.cs">
+      <DependentUpon>Potvrda.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PrintRibbonControllerResources1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>PrintRibbonControllerResources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="ProgramNameClass.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Report.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Report.Designer.cs">
+      <DependentUpon>Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports_UserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports_UserControl.Designer.cs">
+      <DependentUpon>Reports_UserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Resources\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Settings.cs" />
+    <Compile Include="ValeoDataSet.cs">
+      <DependentUpon>ValeoDataSet.xsd</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ValeoDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ValeoDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="MesecenIzvestajZaBonusi.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MesecenIzvestajZaBonusi.Designer.cs">
+      <DependentUpon>MesecenIzvestajZaBonusi.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AboutBox1.resx">
+      <DependentUpon>AboutBox1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChangePasswordForm.resx">
+      <DependentUpon>ChangePasswordForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FinansiskiPregled.resx">
+      <DependentUpon>FinansiskiPregled.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MescenIzvestajPoNacinPlakanje.resx">
+      <DependentUpon>MescenIzvestajPoNacinPlakanje.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MesecenIzvestajPoUslugi.resx">
+      <DependentUpon>MesecenIzvestajPoUslugi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MesecenIzvestaj_Employee.resx">
+      <DependentUpon>MesecenIzvestaj_Employee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyCustomMsgBox4.resx">
+      <DependentUpon>MyCustomMsgBox4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DnevenPrometPacienti_UserControl.resx">
+      <DependentUpon>DnevenPrometPacienti_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PregledMesecenIzvestajPoUslugi_UserControl.resx">
+      <DependentUpon>PregledMesecenIzvestajPoUslugi_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PregledMesecenIzvestajPoNacinPlakanje_UserControl.resx">
+      <DependentUpon>PregledMesecenIzvestajPoNacinPlakanje_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PregledMesecenIzvestajZaBonusi_UserControl.resx">
+      <DependentUpon>PregledMesecenIzvestajZaBonusi_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PregledMesecenIzvestajPoVraboten_UserControl.resx">
+      <DependentUpon>PregledMesecenIzvestajPoVraboten_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PregledFinansiskiPregled_UserControl.resx">
+      <DependentUpon>PregledFinansiskiPregled_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VlezniFakturi_UserControl.resx">
+      <DependentUpon>VlezniFakturi_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IzlezniFakturi_UserControl.resx">
+      <DependentUpon>IzlezniFakturi_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Komitenti_UserControl.resx">
+      <DependentUpon>Komitenti_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Trosoci_UserControl.resx">
+      <DependentUpon>Trosoci_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Diagnozi_UserControl.resx">
+      <DependentUpon>Diagnozi_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RodendeniIzvestaj.resx">
+      <DependentUpon>RodendeniIzvestaj.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MesecenIzvestajDetalno.resx">
+      <DependentUpon>MesecenIzvestajDetalno.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyCustomMsgBox3.resx">
+      <DependentUpon>MyCustomMsgBox3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PregledTerminiVraboteni.resx">
+      <DependentUpon>PregledTerminiVraboteni.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PregledMesecenDetalno_UserControl.resx">
+      <DependentUpon>PregledMesecenDetalno_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PregledTerminiVraboteni_UserControl.resx">
+      <DependentUpon>PregledTerminiVraboteni_UserControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PregledTermini_UserControl.resx">
+      <DependentUpon>PregledTermini_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PregledTermini.resx">
+      <DependentUpon>PregledTermini.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DnevenIzvestaj.resx">
+      <DependentUpon>DnevenIzvestaj.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GodisenIzvestaj.resx">
+      <DependentUpon>GodisenIzvestaj.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IzjavaSoglasnost.resx">
+      <DependentUpon>IzjavaSoglasnost.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Izvestaj.resx">
+      <DependentUpon>Izvestaj.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Korisnici_UserControl.resx">
+      <DependentUpon>Korisnici_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogInForm.resx">
+      <DependentUpon>LogInForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MedicinskaIstorija.resx">
+      <DependentUpon>MedicinskaIstorija.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MedicinskaIstorija_UserControl.resx">
+      <DependentUpon>MedicinskaIstorija_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MesecenIzvestaj.resx">
+      <DependentUpon>MesecenIzvestaj.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyCustomMsgBox.resx">
+      <DependentUpon>MyCustomMsgBox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyCustomMsgBox1.resx">
+      <DependentUpon>MyCustomMsgBox1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyCustomMsgBox2.resx">
+      <DependentUpon>MyCustomMsgBox2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyCustomMsgBoxError.resx">
+      <DependentUpon>MyCustomMsgBoxError.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OutlookAppointmentForm.resx">
+      <DependentUpon>OutlookAppointmentForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Pacienti_UserControl.resx">
+      <DependentUpon>Pacienti_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Podesuvanje_UserControl.resx">
+      <DependentUpon>Podesuvanje_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PosleTerapija.resx">
+      <DependentUpon>PosleTerapija.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Potvrda.resx">
+      <DependentUpon>Potvrda.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PrintRibbonControllerResources.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>PrintRibbonControllerResources1.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Report.resx">
+      <DependentUpon>Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports_UserControl.resx">
+      <DependentUpon>Reports_UserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MesecenIzvestajZaBonusi.resx">
+      <DependentUpon>MesecenIzvestajZaBonusi.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DXApplication1_TemporaryKey.pfx" />
+    <None Include="Manuals\UserManual.pdf" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="ValeoDataSet.xsc">
+      <DependentUpon>ValeoDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="ValeoDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ValeoDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="ValeoDataSet.xss">
+      <DependentUpon>ValeoDataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-organ-transplantation-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-caduceus-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\StatusAnnotations_Alert_32xLG_color.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\StatusAnnotations_Complete_and_ok_32xLG_color.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\StatusAnnotations_Help_and_inconclusive_32xLG_color.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\error_red_32x32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="MedicalSoft.ico" />
+    <None Include="Resources\security_personalid.svg" />
+    <None Include="Resources\business_report.svg" />
+    <None Include="Resources\financial1.svg" />
+    <None Include="Resources\bo_report3.svg" />
+    <None Include="Resources\bo_contract.svg" />
+    <None Include="Resources\bo_report2.svg" />
+    <None Include="Resources\bo_report1.svg" />
+    <None Include="Resources\bo_report.svg" />
+    <None Include="Resources\newcustomer.svg" />
+    <None Include="Resources\removeheader.svg" />
+    <None Include="Resources\snapinsertheader.svg" />
+    <None Include="Resources\business_dollarcircled.svg" />
+    <None Include="Resources\financial.svg" />
+    <None Include="Resources\issue_32x32.png" />
+    <None Include="Resources\bo_document.svg" />
+    <None Include="Resources\paste.svg" />
+    <None Include="Resources\copy.svg" />
+    <None Include="Resources\cut.svg" />
+  </ItemGroup>
+  <ItemGroup>
+    <PublishFile Include="DevExpress.Images.v19.2">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Exclude</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="DevExpress.PivotGrid.v19.2.Core">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Exclude</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="DevExpress.XtraLayout.v19.2">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Exclude</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="de\DevExpress.PivotGrid.v19.2.Core.resources">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Exclude</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Satellite</FileType>
+    </PublishFile>
+    <PublishFile Include="de\DevExpress.XtraWizard.v19.2.resources">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Exclude</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Satellite</FileType>
+    </PublishFile>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
