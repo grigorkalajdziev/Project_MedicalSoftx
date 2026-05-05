@@ -167,28 +167,28 @@
     <Compile Include="dpIzlezniFakturi.cs" />
     <Compile Include="dpVlezniFakturi.cs" />
     <Compile Include="dpKomitenti.cs" />
-    <Compile Include="FinansiskiPregled.cs">
+    <Compile Include="Reports\FinansiskiPregled.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="FinansiskiPregled.Designer.cs">
+    <Compile Include="Reports\FinansiskiPregled.Designer.cs">
       <DependentUpon>FinansiskiPregled.cs</DependentUpon>
     </Compile>
-    <Compile Include="MescenIzvestajPoNacinPlakanje.cs">
+    <Compile Include="Reports\MescenIzvestajPoNacinPlakanje.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="MescenIzvestajPoNacinPlakanje.Designer.cs">
+    <Compile Include="Reports\MescenIzvestajPoNacinPlakanje.Designer.cs">
       <DependentUpon>MescenIzvestajPoNacinPlakanje.cs</DependentUpon>
     </Compile>
-    <Compile Include="MesecenIzvestajPoUslugi.cs">
+    <Compile Include="Reports\MesecenIzvestajPoUslugi.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="MesecenIzvestajPoUslugi.Designer.cs">
+    <Compile Include="Reports\MesecenIzvestajPoUslugi.Designer.cs">
       <DependentUpon>MesecenIzvestajPoUslugi.cs</DependentUpon>
     </Compile>
-    <Compile Include="MesecenIzvestaj_Employee.cs">
+    <Compile Include="Reports\MesecenIzvestaj_Employee.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="MesecenIzvestaj_Employee.Designer.cs">
+    <Compile Include="Reports\MesecenIzvestaj_Employee.Designer.cs">
       <DependentUpon>MesecenIzvestaj_Employee.cs</DependentUpon>
     </Compile>
     <Compile Include="MyCustomMsgBox4.cs">
@@ -266,16 +266,16 @@
     </Compile>
     <Compile Include="dpTrosoci.cs" />
     <Compile Include="dpUslugi.cs" />
-    <Compile Include="RodendeniIzvestaj.cs">
+    <Compile Include="Reports\RodendeniIzvestaj.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="RodendeniIzvestaj.Designer.cs">
+    <Compile Include="Reports\RodendeniIzvestaj.Designer.cs">
       <DependentUpon>RodendeniIzvestaj.cs</DependentUpon>
     </Compile>
-    <Compile Include="MesecenIzvestajDetalno.cs">
+    <Compile Include="Reports\MesecenIzvestajDetalno.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="MesecenIzvestajDetalno.Designer.cs">
+    <Compile Include="Reports\MesecenIzvestajDetalno.Designer.cs">
       <DependentUpon>MesecenIzvestajDetalno.cs</DependentUpon>
     </Compile>
     <Compile Include="MyCustomMsgBox3.cs">
@@ -308,16 +308,16 @@
     <Compile Include="PregledTermini_UserControl.Designer.cs">
       <DependentUpon>PregledTermini_UserControl.cs</DependentUpon>
     </Compile>
-    <Compile Include="PregledTermini.cs">
+    <Compile Include="Reports\PregledTermini.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="PregledTermini.Designer.cs">
+    <Compile Include="Reports\PregledTermini.Designer.cs">
       <DependentUpon>PregledTermini.cs</DependentUpon>
     </Compile>
-    <Compile Include="DnevenIzvestaj.cs">
+    <Compile Include="Reports\DnevenIzvestaj.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="DnevenIzvestaj.Designer.cs">
+    <Compile Include="Reports\DnevenIzvestaj.Designer.cs">
       <DependentUpon>DnevenIzvestaj.cs</DependentUpon>
     </Compile>
     <Compile Include="dpDijagnozi.cs" />
@@ -325,22 +325,22 @@
     <Compile Include="dpKonfig.cs" />
     <Compile Include="dpKorisnici.cs" />
     <Compile Include="dpPacienti.cs" />
-    <Compile Include="GodisenIzvestaj.cs">
+    <Compile Include="Reports\GodisenIzvestaj.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="GodisenIzvestaj.Designer.cs">
+    <Compile Include="Reports\GodisenIzvestaj.Designer.cs">
       <DependentUpon>GodisenIzvestaj.cs</DependentUpon>
     </Compile>
-    <Compile Include="IzjavaSoglasnost.cs">
+    <Compile Include="Reports\IzjavaSoglasnost.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="IzjavaSoglasnost.Designer.cs">
+    <Compile Include="Reports\IzjavaSoglasnost.Designer.cs">
       <DependentUpon>IzjavaSoglasnost.cs</DependentUpon>
     </Compile>
-    <Compile Include="Izvestaj.cs">
+    <Compile Include="Reports\Izvestaj.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="Izvestaj.Designer.cs">
+    <Compile Include="Reports\Izvestaj.Designer.cs">
       <DependentUpon>Izvestaj.cs</DependentUpon>
     </Compile>
     <Compile Include="Korisnici_UserControl.cs">
@@ -361,10 +361,10 @@
     <Compile Include="MainForm.Designer.cs">
       <DependentUpon>MainForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="MedicinskaIstorija.cs">
+    <Compile Include="Reports\MedicinskaIstorija.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="MedicinskaIstorija.Designer.cs">
+    <Compile Include="Reports\MedicinskaIstorija.Designer.cs">
       <DependentUpon>MedicinskaIstorija.cs</DependentUpon>
     </Compile>
     <Compile Include="MedicinskaIstorija_UserControl.cs">
@@ -373,10 +373,10 @@
     <Compile Include="MedicinskaIstorija_UserControl.Designer.cs">
       <DependentUpon>MedicinskaIstorija_UserControl.cs</DependentUpon>
     </Compile>
-    <Compile Include="MesecenIzvestaj.cs">
+    <Compile Include="Reports\MesecenIzvestaj.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="MesecenIzvestaj.Designer.cs">
+    <Compile Include="Reports\MesecenIzvestaj.Designer.cs">
       <DependentUpon>MesecenIzvestaj.cs</DependentUpon>
     </Compile>
     <Compile Include="MyCustomMsgBox.cs">
@@ -421,16 +421,16 @@
     <Compile Include="Podesuvanje_UserControl.Designer.cs">
       <DependentUpon>Podesuvanje_UserControl.cs</DependentUpon>
     </Compile>
-    <Compile Include="PosleTerapija.cs">
+    <Compile Include="Reports\PosleTerapija.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="PosleTerapija.Designer.cs">
+    <Compile Include="Reports\PosleTerapija.Designer.cs">
       <DependentUpon>PosleTerapija.cs</DependentUpon>
     </Compile>
-    <Compile Include="Potvrda.cs">
+    <Compile Include="Reports\Potvrda.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="Potvrda.Designer.cs">
+    <Compile Include="Reports\Potvrda.Designer.cs">
       <DependentUpon>Potvrda.cs</DependentUpon>
     </Compile>
     <Compile Include="PrintRibbonControllerResources1.Designer.cs">
@@ -441,10 +441,10 @@
     <Compile Include="Program.cs" />
     <Compile Include="ProgramNameClass.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="Report.cs">
+    <Compile Include="Reports\Report.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="Report.Designer.cs">
+    <Compile Include="Reports\Report.Designer.cs">
       <DependentUpon>Report.cs</DependentUpon>
     </Compile>
     <Compile Include="Reports_UserControl.cs">
@@ -468,10 +468,10 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>ValeoDataSet.xsd</DependentUpon>
     </Compile>
-    <Compile Include="MesecenIzvestajZaBonusi.cs">
+    <Compile Include="Reports\MesecenIzvestajZaBonusi.cs">
       <SubType>Component</SubType>
     </Compile>
-    <Compile Include="MesecenIzvestajZaBonusi.Designer.cs">
+    <Compile Include="Reports\MesecenIzvestajZaBonusi.Designer.cs">
       <DependentUpon>MesecenIzvestajZaBonusi.cs</DependentUpon>
     </Compile>
     <EmbeddedResource Include="AboutBox1.resx">
@@ -480,16 +480,16 @@
     <EmbeddedResource Include="ChangePasswordForm.resx">
       <DependentUpon>ChangePasswordForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="FinansiskiPregled.resx">
+    <EmbeddedResource Include="Reports\FinansiskiPregled.resx">
       <DependentUpon>FinansiskiPregled.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="MescenIzvestajPoNacinPlakanje.resx">
+    <EmbeddedResource Include="Reports\MescenIzvestajPoNacinPlakanje.resx">
       <DependentUpon>MescenIzvestajPoNacinPlakanje.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="MesecenIzvestajPoUslugi.resx">
+    <EmbeddedResource Include="Reports\MesecenIzvestajPoUslugi.resx">
       <DependentUpon>MesecenIzvestajPoUslugi.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="MesecenIzvestaj_Employee.resx">
+    <EmbeddedResource Include="Reports\MesecenIzvestaj_Employee.resx">
       <DependentUpon>MesecenIzvestaj_Employee.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="MyCustomMsgBox4.resx">
@@ -528,10 +528,10 @@
     <EmbeddedResource Include="Diagnozi_UserControl.resx">
       <DependentUpon>Diagnozi_UserControl.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="RodendeniIzvestaj.resx">
+    <EmbeddedResource Include="Reports\RodendeniIzvestaj.resx">
       <DependentUpon>RodendeniIzvestaj.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="MesecenIzvestajDetalno.resx">
+    <EmbeddedResource Include="Reports\MesecenIzvestajDetalno.resx">
       <DependentUpon>MesecenIzvestajDetalno.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="MyCustomMsgBox3.resx">
@@ -550,19 +550,19 @@
     <EmbeddedResource Include="PregledTermini_UserControl.resx">
       <DependentUpon>PregledTermini_UserControl.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="PregledTermini.resx">
+    <EmbeddedResource Include="Reports\PregledTermini.resx">
       <DependentUpon>PregledTermini.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="DnevenIzvestaj.resx">
+    <EmbeddedResource Include="Reports\DnevenIzvestaj.resx">
       <DependentUpon>DnevenIzvestaj.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="GodisenIzvestaj.resx">
+    <EmbeddedResource Include="Reports\GodisenIzvestaj.resx">
       <DependentUpon>GodisenIzvestaj.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="IzjavaSoglasnost.resx">
+    <EmbeddedResource Include="Reports\IzjavaSoglasnost.resx">
       <DependentUpon>IzjavaSoglasnost.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Izvestaj.resx">
+    <EmbeddedResource Include="Reports\Izvestaj.resx">
       <DependentUpon>Izvestaj.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Korisnici_UserControl.resx">
@@ -575,13 +575,13 @@
       <DependentUpon>MainForm.cs</DependentUpon>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="MedicinskaIstorija.resx">
+    <EmbeddedResource Include="Reports\MedicinskaIstorija.resx">
       <DependentUpon>MedicinskaIstorija.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="MedicinskaIstorija_UserControl.resx">
       <DependentUpon>MedicinskaIstorija_UserControl.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="MesecenIzvestaj.resx">
+    <EmbeddedResource Include="Reports\MesecenIzvestaj.resx">
       <DependentUpon>MesecenIzvestaj.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="MyCustomMsgBox.resx">
@@ -606,10 +606,10 @@
     <EmbeddedResource Include="Podesuvanje_UserControl.resx">
       <DependentUpon>Podesuvanje_UserControl.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="PosleTerapija.resx">
+    <EmbeddedResource Include="Reports\PosleTerapija.resx">
       <DependentUpon>PosleTerapija.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Potvrda.resx">
+    <EmbeddedResource Include="Reports\Potvrda.resx">
       <DependentUpon>Potvrda.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="PrintRibbonControllerResources.resx">
@@ -628,7 +628,7 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
-    <EmbeddedResource Include="Report.resx">
+    <EmbeddedResource Include="Reports\Report.resx">
       <DependentUpon>Report.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Reports_UserControl.resx">
@@ -639,7 +639,7 @@
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="MesecenIzvestajZaBonusi.resx">
+    <EmbeddedResource Include="Reports\MesecenIzvestajZaBonusi.resx">
       <DependentUpon>MesecenIzvestajZaBonusi.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="app.config">
